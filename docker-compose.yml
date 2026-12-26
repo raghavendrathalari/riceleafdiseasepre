@@ -1,0 +1,27 @@
+# docker compose up --build
+#   frontend: http://localhost:5173    backend: http://localhost:8000/docs
+# Train models on the host first (README -> Training); the trained files are mounted into the backend.
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports: ["8000:8000"]
+    environment:
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+      DATABASE_PATH: /srv/backend/runtime/predictions.db
+      STATE_FILE: /srv/backend/runtime/app_state.json
+      UPLOADS_DIR: /srv/backend/runtime/uploads
+    volumes:
+      - ./backend/saved_models:/srv/backend/saved_models
+      - ./backend/outputs:/srv/backend/outputs
+      - runtime:/srv/backend/runtime
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports: ["5173:80"]
+    depends_on: [backend]
+volumes:
+  runtime:

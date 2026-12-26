@@ -1,0 +1,8 @@
+# Training / evaluation only (Python 3.10-3.12)
+tensorflow==2.16.2
+numpy==1.26.4
+pillow==10.4.0
+scikit-learn==1.5.2
+matplotlib==3.9.2
+# Reader for the CC BY rice-image supplement's embedded-image Parquet file.
+pyarrow==19.0.1

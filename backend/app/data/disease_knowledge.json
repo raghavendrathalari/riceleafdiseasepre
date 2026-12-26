@@ -1,0 +1,232 @@
+{
+  "disclaimer": "General educational information only. It is not a professional agricultural diagnosis. Disease identification from a photograph can be wrong; please confirm with a local agricultural extension officer, plant pathologist or agronomist before taking any treatment decision. Always follow local regulations and product labels for any crop-protection product.",
+  "diseases": [
+    {
+      "key": "bacterial_leaf_blight",
+      "name": "Bacterial Leaf Blight",
+      "aliases": ["bacterial blight", "blb", "bacterial leaf blight"],
+      "cause_type": "Bacterial",
+      "causal_agent": "Xanthomonas oryzae pv. oryzae",
+      "description": "A bacterial disease that enters the plant through leaf tips, wounds and natural openings. It can spread quickly through irrigation or rain water and wind-driven rain, and can reduce the green leaf area available for grain filling.",
+      "symptoms": [
+        "Water-soaked to yellowish stripes that start at the leaf tip or edges",
+        "Stripes grow along the leaf and turn straw-yellow, then whitish-grey",
+        "Wavy, irregular lesion margins",
+        "In young plants, leaves may wilt and dry out (sometimes called 'kresek')"
+      ],
+      "leaf_characteristics": [
+        "Long lesions running from the tip or margins towards the base",
+        "Yellow-to-white drying of the affected leaf area with a wavy edge",
+        "Milky or yellowish bacterial ooze may be visible on young lesions in the early morning"
+      ],
+      "favorable_conditions": [
+        "Warm, humid and rainy weather with strong winds",
+        "Excess nitrogen fertiliser",
+        "Fields flooded by storm water or shared irrigation water"
+      ],
+      "prevention": [
+        "Use resistant or tolerant varieties and healthy, certified seed",
+        "Avoid excessive nitrogen; use balanced fertilisation",
+        "Keep fields and bunds free of weeds and infected crop residue",
+        "Avoid moving water from infected fields to healthy fields",
+        "Avoid clipping or injuring seedlings at transplanting"
+      ],
+      "management": [
+        "Drain the field and avoid further heavy nitrogen application when symptoms appear",
+        "Remove or destroy severely infected plant material where practical",
+        "Chemical options are limited and often not very effective; ask your local agricultural extension service what is recommended and permitted in your region"
+      ]
+    },
+    {
+      "key": "blast",
+      "name": "Blast",
+      "aliases": ["rice blast", "leaf blast", "neck blast"],
+      "cause_type": "Fungal",
+      "causal_agent": "Magnaporthe oryzae",
+      "description": "One of the most widespread and damaging rice diseases. The fungus can infect leaves (leaf blast), nodes and the neck of the panicle (neck blast), the latter causing the most direct grain loss.",
+      "symptoms": [
+        "Small spots that enlarge into diamond- or spindle-shaped lesions",
+        "Lesions have a grey or whitish centre with a brown to reddish-brown border",
+        "Severe infection can make whole leaves dry out",
+        "Neck and node infection can cause broken necks and empty or partly filled grains"
+      ],
+      "leaf_characteristics": [
+        "Eye-shaped (spindle) lesions with pointed ends",
+        "Pale grey/white centre surrounded by a darker brown margin",
+        "Lesions may merge on susceptible varieties"
+      ],
+      "favorable_conditions": [
+        "High humidity and long periods of leaf wetness (dew, drizzle)",
+        "Cool nights and moderate day temperatures",
+        "Excess nitrogen and very dense planting"
+      ],
+      "prevention": [
+        "Plant resistant varieties recommended for your area",
+        "Use balanced nitrogen fertilisation; avoid late heavy doses",
+        "Use clean seed and avoid overly dense planting",
+        "Manage crop residue and volunteer rice that may carry the fungus"
+      ],
+      "management": [
+        "Monitor fields regularly during humid periods so that infection is noticed early",
+        "Maintain proper water management and avoid water stress",
+        "Fungicides can help in high-risk situations, but product, timing and rate must follow local extension guidance and the product label"
+      ]
+    },
+    {
+      "key": "brown_spot",
+      "name": "Brown Spot",
+      "aliases": ["brownspot", "helminthosporiosis"],
+      "cause_type": "Fungal",
+      "causal_agent": "Bipolaris oryzae (Cochliobolus miyabeanus)",
+      "description": "A fungal disease often associated with nutrient-poor soils and stressed plants. It affects leaves and grains and can reduce yield and grain quality.",
+      "symptoms": [
+        "Small, oval to round brown spots scattered over the leaf",
+        "Older spots may have a grey or light-brown centre with a dark-brown margin",
+        "Spots are often surrounded by a yellow halo",
+        "Heavy infection can cause leaf drying and discoloured grains"
+      ],
+      "leaf_characteristics": [
+        "Many small oval brown spots, similar in size, spread across the leaf blade",
+        "Yellowish halo around some lesions",
+        "Spots can merge into larger dead patches on severely infected leaves"
+      ],
+      "favorable_conditions": [
+        "Nutrient-deficient soils (for example low potassium or silicon) and poor soil fertility",
+        "Drought or water stress",
+        "Warm temperatures with high humidity or prolonged leaf wetness"
+      ],
+      "prevention": [
+        "Improve soil fertility with balanced nutrition based on a soil test",
+        "Use healthy seed and, where recommended locally, seed treatment",
+        "Avoid water stress and keep fields weed-free",
+        "Use varieties with better tolerance where available"
+      ],
+      "management": [
+        "Correct nutrient deficiencies identified through soil or tissue testing",
+        "Remove heavily infected residues after harvest",
+        "If chemical control is considered, follow local extension advice and the product label"
+      ]
+    },
+    {
+      "key": "sheath_blight",
+      "name": "Sheath Blight",
+      "aliases": ["sheath blight disease", "rhizoctonia sheath blight"],
+      "cause_type": "Fungal",
+      "causal_agent": "Rhizoctonia solani",
+      "description": "A soil- and residue-borne fungal disease that starts on the leaf sheaths near the water line and can climb up the plant in dense, humid crops, damaging leaves and reducing grain filling.",
+      "symptoms": [
+        "Oval or irregular greenish-grey, water-soaked lesions on the leaf sheath near the water level",
+        "Lesions enlarge, develop a tan or whitish centre and a brown border",
+        "Lesions can move upward and spread to leaf blades",
+        "Severe infection can cause lodging and poor grain filling"
+      ],
+      "leaf_characteristics": [
+        "Large irregular lesions with a pale (bleached) centre and darker brown margin",
+        "Lesions with a banded 'snakeskin'-like pattern may appear on sheaths and leaf blades",
+        "Neighbouring lesions can merge and cover large areas"
+      ],
+      "favorable_conditions": [
+        "Dense plant stands and thick canopies",
+        "High nitrogen levels",
+        "Warm, humid conditions and standing water"
+      ],
+      "prevention": [
+        "Use recommended seed rates and spacing to avoid very dense canopies",
+        "Apply nitrogen in a balanced way",
+        "Control weeds on bunds and in the field and remove infected stubble and residue",
+        "Rotate crops where practical and choose tolerant varieties if available"
+      ],
+      "management": [
+        "Scout fields from tillering onwards, looking at the lower part of the plant",
+        "Improve air circulation and water management where possible",
+        "Fungicide decisions should be based on local thresholds and extension recommendations"
+      ]
+    },
+    {
+      "key": "tungro",
+      "name": "Tungro",
+      "aliases": ["rice tungro", "tungro disease", "rice tungro disease"],
+      "cause_type": "Viral",
+      "causal_agent": "Rice tungro bacilliform virus (RTBV) together with Rice tungro spherical virus (RTSV), spread by leafhoppers (e.g. green leafhopper)",
+      "description": "A viral disease transmitted by leafhoppers. Infected plants are stunted and show discoloured leaves, and yield loss can be high when infection happens early. Viral diseases cannot be cured once a plant is infected, so management focuses on prevention and vector control.",
+      "symptoms": [
+        "Yellow to orange-yellow discolouration of leaves, often starting at the tips",
+        "Stunted growth and reduced tillering",
+        "Leaves may look slightly twisted or may show rust-coloured specks",
+        "Delayed flowering and small or partly filled panicles"
+      ],
+      "leaf_characteristics": [
+        "Uniform yellow-orange colour on the leaf tip that moves down the blade",
+        "Discolouration pattern is generally not spot-like, unlike many fungal diseases",
+        "Younger leaves of infected plants may be pale or mottled"
+      ],
+      "favorable_conditions": [
+        "Presence of infected plants (including volunteer rice and stubble) and virus-carrying leafhoppers",
+        "Staggered planting that allows continuous leafhopper and virus build-up",
+        "Susceptible varieties"
+      ],
+      "prevention": [
+        "Grow resistant or tolerant varieties recommended for your area",
+        "Synchronise planting within an area to break the leafhopper-virus cycle",
+        "Remove infected plants, volunteer rice and stubble after harvest",
+        "Monitor leafhopper numbers and take action at the right time on local advice"
+      ],
+      "management": [
+        "Remove and destroy infected plants early where this is practical",
+        "Control the leafhopper vector using locally recommended methods",
+        "Ask your local agricultural extension officer about regional tungro management programmes"
+      ]
+    },
+    {
+      "key": "leaf_smut",
+      "name": "Leaf Smut",
+      "aliases": ["rice leaf smut", "leafsmut"],
+      "cause_type": "Fungal",
+      "causal_agent": "Entyloma oryzae",
+      "description": "A fungal disease of rice leaves. It is generally less damaging than major diseases such as blast, but severe infection can reduce healthy leaf area.",
+      "symptoms": [
+        "Small, narrow dark-green to black streaks or spots on leaves",
+        "Lesions may become dark and powdery as fungal spores develop",
+        "Affected areas can merge on heavily infected leaves"
+      ],
+      "leaf_characteristics": [
+        "Short, narrow dark marks running along the leaf blade",
+        "Dark, sometimes raised or powdery lesions that differ from the larger spindle-shaped lesions of blast"
+      ],
+      "favorable_conditions": [
+        "Warm, humid conditions and prolonged leaf wetness",
+        "Dense crops with limited air movement"
+      ],
+      "prevention": [
+        "Use healthy seed and varieties recommended by local agricultural services",
+        "Remove infected crop residue and manage volunteer rice",
+        "Avoid excessive nitrogen and maintain balanced crop nutrition"
+      ],
+      "management": [
+        "Scout fields and confirm suspected symptoms with a local agricultural expert",
+        "Use locally recommended cultural practices; do not apply crop-protection products based on this image prediction alone"
+      ]
+    },
+    {
+      "key": "healthy",
+      "name": "Healthy",
+      "aliases": ["healthy leaf", "healthy rice leaf"],
+      "cause_type": "No disease detected",
+      "causal_agent": "Not applicable",
+      "description": "The model's closest match is a healthy rice-leaf image. This does not prove that the plant is free of disease or other crop problems.",
+      "symptoms": [
+        "No obvious disease-like lesions in the photographed area"
+      ],
+      "leaf_characteristics": [
+        "Leaf tissue appears generally green and intact in the image"
+      ],
+      "favorable_conditions": [],
+      "prevention": [
+        "Continue regular field scouting and follow locally recommended crop-management practices"
+      ],
+      "management": [
+        "No treatment is indicated by this model result alone; keep monitoring the crop and consult a local agricultural expert if symptoms appear"
+      ]
+    }
+  ]
+}

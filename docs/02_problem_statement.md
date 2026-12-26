@@ -1,0 +1,2 @@
+# 2. Problem Statement
+Given a photograph of a rice leaf, classify the disease among five classes (Bacterial Leaf Blight, Blast, Brown Spot, Sheath Blight, Tungro) and present the result in a way that a non-technical user can understand and trust: with a confidence level, alternative candidates, a visual explanation of the model's focus, and general educational information. The system must remain usable when no model is trained, when the image is unsuitable, or when parts of the system fail.

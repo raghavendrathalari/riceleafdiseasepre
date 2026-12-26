@@ -1,0 +1,2 @@
+# 18. Conclusion
+The project delivers a complete, reproducible and explainable rice leaf disease classification application built around the idea of the reference paper, extended with model comparison, Grad-CAM, an API, a web interface and a research dashboard. Final conclusions about accuracy must be written only after training and evaluation on the actual dataset, using the generated results and keeping them separate from the reference paper's reported results.

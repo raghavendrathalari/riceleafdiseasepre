@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+.env
+backend/.env
+backend/logs/
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/predictions.db
+backend/app_state.json
+# trained models and evaluation outputs are generated locally
+backend/saved_models/*
+!backend/saved_models/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+# datasets are not committed
+data/raw/*
+data/train/*
+data/validation/*
+data/test/*
+data/field_study/
+data/non_rice_gate/
+data/dataset_report.json
+data/split_manifest.json
+!data/*/.gitkeep

@@ -1,0 +1,16 @@
+2026-12-03 22:23:59.269097: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-03 22:24:01.782724: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+22:24:51 | INFO    | ml.trainer | Classes: ['bacterial_leaf_blight', 'blast', 'brown_spot', 'healthy', 'leaf_smut', 'sheath_blight', 'tungro']
+22:24:51 | INFO    | ml.trainer | Split sizes: {'train': 10158, 'validation': 2182, 'test': 2184}
+2026-12-03 22:24:52.162771: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+22:24:54 | INFO    | ml.trainer | Class weights (power=1.00): {'bacterial_leaf_blight': 1.567, 'blast': 0.909, 'brown_spot': 0.614, 'healthy': 1.318, 'leaf_smut': 2.885, 'sheath_blight': 1.224, 'tungro': 0.585}
+22:24:56 | INFO    | ml.trainer | Built RiceLeaf-LiteCNN: 239,291 parameters
+22:24:56 | INFO    | ml.trainer | === Phase 'full-training': 8 epochs, lr=0.001, trainable params=234,667 ===
+Epoch 1/8
+159/159 - 320s - 2s/step - accuracy: 0.3699 - loss: 1.7854 - val_accuracy: 0.4537 - val_loss: 1.5257 - learning_rate: 0.0010
+Epoch 2/8
+159/159 - 243s - 2s/step - accuracy: 0.5381 - loss: 1.3819 - val_accuracy: 0.5756 - val_loss: 1.2166 - learning_rate: 0.0010
+Epoch 3/8
+159/159 - 247s - 2s/step - accuracy: 0.5891 - loss: 1.2426 - val_accuracy: 0.5788 - val_loss: 1.2108 - learning_rate: 0.0010
+Epoch 4/8

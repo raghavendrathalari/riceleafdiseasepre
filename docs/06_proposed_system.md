@@ -1,0 +1,4 @@
+# 6. Proposed System
+An end-to-end application with: (1) leakage-safe dataset pipeline; (2) three models (RiceLeaf-LiteCNN, MobileNetV3, EfficientNetB0) with identical preprocessing and a fair automatic comparison; (3) Grad-CAM for every prediction; (4) configurable confidence thresholds so uncertain predictions are labelled as such; (5) image validation and quality warnings; (6) a FastAPI REST service with Swagger docs; (7) SQLite prediction history; (8) a React interface with upload, result, history and a research dashboard that displays real evaluation data; (9) tests, Docker and Windows setup.
+
+**Advantages over the existing approaches**: explainable, honest about uncertainty, deployable, reproducible and modular. **Not claimed**: that the system recognises non-leaf images, replaces experts, or achieves any specific accuracy.

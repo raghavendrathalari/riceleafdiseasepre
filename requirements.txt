@@ -1,0 +1,7 @@
+# One virtual environment for everything (backend + ML training + tests).
+# Python 3.10-3.12 (3.11 recommended). TensorFlow 2.16 does NOT support Python 3.13/3.14.
+-r backend/requirements.txt
+scikit-learn==1.5.2
+matplotlib==3.9.2
+pytest==8.3.4
+httpx==0.28.1

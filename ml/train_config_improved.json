@@ -1,0 +1,33 @@
+{
+  "data_dir": "data/field_study",
+  "img_size": 160,
+  "batch_size": 64,
+  "epochs": 8,
+  "learning_rate": 0.001,
+  "dropout": 0.3,
+  "patience": 5,
+  "lr_patience": 3,
+  "lr_factor": 0.5,
+  "min_lr": 1e-07,
+  "monitor": "val_loss",
+  "seed": 42,
+  "label_mode": "int",
+  "label_smoothing": 0.05,
+  "class_weights": true,
+  "class_weight_power": 1.0,
+  "val_split": 0.15,
+  "test_split": 0.15,
+  "auto_prepare": true,
+  "near_duplicate_distance": 2,
+  "augmentation": {
+    "enabled": true,
+    "horizontal_flip": true,
+    "vertical_flip": true,
+    "rotation_degrees": 20.0,
+    "width_shift": 0.1,
+    "height_shift": 0.1,
+    "zoom": 0.15,
+    "brightness": 0.15,
+    "contrast": 0.15
+  }
+}
